@@ -1,0 +1,19 @@
+@model SistemasVeiculosMVC.Models.Veiculo
+
+<h2>Cadastrar Veiculos</h2>
+
+<form asp-action="Criar">
+    <label>Modelo:</label>
+    <input type="text" name="ModeloConstrutor" class="form-control">
+
+    <label>Ano:</label>
+    <input type="number" name="AnoConstrutor" class="form-control">
+
+    <label>Tipo do Veiculo:</label>
+    <select name="TipoVeiculo" class="form-control" required>
+        <option value="Carro">Carro</option>
+        <option value="Moto">Moto</option>
+    </select>
+
+    <button type="submit" class="btn btn-success">Salvar</button>
+</form>
